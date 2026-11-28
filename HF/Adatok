@@ -1,0 +1,183 @@
+[ {
+  "id" : "faea6804-1c56-4376-9dcb-d7dbef25b45f",
+  "name" : "Falco KC",
+  "city" : "Szombathely",
+  "foundedYear" : 1980,
+  "players" : [ {
+    "id" : "6d0e2dce-8eca-4711-9701-8050def4b9cd",
+    "name" : "Perl Zoltán",
+    "position" : "SG",
+    "jerseyNumber" : 9,
+    "heightCm" : 195,
+    "teamId" : "faea6804-1c56-4376-9dcb-d7dbef25b45f",
+    "stats" : [ {
+      "opponent" : "Falco KC",
+      "date" : "2026-11-17",
+      "points" : 17,
+      "rebounds" : 7,
+      "assists" : 4
+    } ],
+    "averagePoints" : 17.0,
+    "averageRebounds" : 7.0,
+    "averageAssists" : 4.0
+  }, {
+    "id" : "3aac1f49-a3b2-400d-b62e-191c285a9b9b",
+    "name" : "Keller Ákos",
+    "position" : "C",
+    "jerseyNumber" : 14,
+    "heightCm" : 208,
+    "teamId" : "faea6804-1c56-4376-9dcb-d7dbef25b45f",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  } ],
+  "averageHeight" : 201.5
+}, {
+  "id" : "ec4edfa0-f077-4288-938f-e7baa309b1ff",
+  "name" : "Körmend",
+  "city" : "Körmend",
+  "foundedYear" : 1962,
+  "players" : [ ],
+  "averageHeight" : 0.0
+}, {
+  "id" : "d63b0344-0654-40f2-bcf0-3eec1e100c9d",
+  "name" : "Atomerőmű SE",
+  "city" : "Paks",
+  "foundedYear" : 1954,
+  "players" : [ {
+    "id" : "3ded7796-6e90-445b-a4e0-35ed6edbb663",
+    "name" : "Merkl Barna",
+    "position" : "PG",
+    "jerseyNumber" : 11,
+    "heightCm" : 190,
+    "teamId" : "d63b0344-0654-40f2-bcf0-3eec1e100c9d",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  }, {
+    "id" : "d9acf5ed-b985-4372-81c0-3eb15baf9328",
+    "name" : "Géringer Gergő",
+    "position" : "SF",
+    "jerseyNumber" : 4,
+    "heightCm" : 200,
+    "teamId" : "d63b0344-0654-40f2-bcf0-3eec1e100c9d",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  }, {
+    "id" : "fb20b234-2e5b-4919-95b3-5e45efcd7e47",
+    "name" : "Benke Szilárd",
+    "position" : "PG",
+    "jerseyNumber" : 8,
+    "heightCm" : 197,
+    "teamId" : "d63b0344-0654-40f2-bcf0-3eec1e100c9d",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  } ],
+  "averageHeight" : 195.66666666666666
+}, {
+  "id" : "d54eb3b6-84a9-4493-ba32-4b66c568cdf8",
+  "name" : "Szolnoki Olaj",
+  "city" : "Szolnok",
+  "foundedYear" : 1987,
+  "players" : [ {
+    "id" : "fdd315a5-e9ae-4b89-a96b-4ba0a54114d1",
+    "name" : "Cseh Botond",
+    "position" : "PF",
+    "jerseyNumber" : 10,
+    "heightCm" : 198,
+    "teamId" : "d54eb3b6-84a9-4493-ba32-4b66c568cdf8",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  } ],
+  "averageHeight" : 198.0
+}, {
+  "id" : "df4ecafa-4fc5-4fdb-85b4-6a8acfe83ba0",
+  "name" : "Honvéd",
+  "city" : "Budapest",
+  "foundedYear" : 1910,
+  "players" : [ {
+    "id" : "82acce45-7ac9-4dbe-be33-8eb892ace957",
+    "name" : "Simon Kristóf",
+    "position" : "PG",
+    "jerseyNumber" : 0,
+    "heightCm" : 186,
+    "teamId" : "df4ecafa-4fc5-4fdb-85b4-6a8acfe83ba0",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  }, {
+    "id" : "c2783621-bcf7-4bb0-acc9-17295287c8e2",
+    "name" : "Radó Ádám",
+    "position" : "C",
+    "jerseyNumber" : 11,
+    "heightCm" : 203,
+    "teamId" : "df4ecafa-4fc5-4fdb-85b4-6a8acfe83ba0",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  } ],
+  "averageHeight" : 194.5
+}, {
+  "id" : "26ebdb75-6ccb-425c-bc82-dc0e4accb0d1",
+  "name" : "Alba",
+  "city" : "Fehérvár",
+  "foundedYear" : 1934,
+  "players" : [ {
+    "id" : "8978c9ae-a04b-4771-b7c2-5371b1bbc3d9",
+    "name" : "Párkányi Máté",
+    "position" : "SG",
+    "jerseyNumber" : 19,
+    "heightCm" : 196,
+    "teamId" : "26ebdb75-6ccb-425c-bc82-dc0e4accb0d1",
+    "stats" : [ ],
+    "averagePoints" : 0.0,
+    "averageRebounds" : 0.0,
+    "averageAssists" : 0.0
+  } ],
+  "averageHeight" : 196.0
+}, {
+  "id" : "62cccef3-e81c-4324-b537-d5fded51bf01",
+  "name" : "Kasi",
+  "city" : "Kaposvár",
+  "foundedYear" : 1890,
+  "players" : [ ],
+  "averageHeight" : 0.0
+}, {
+  "id" : "7bdb7eb0-36e9-4dcf-b87b-f618ac401359",
+  "name" : "Szedeák",
+  "city" : "Szeged",
+  "foundedYear" : 1981,
+  "players" : [ ],
+  "averageHeight" : 0.0
+}, {
+  "id" : "7f1416db-168f-4272-a9ff-2685b255c897",
+  "name" : "Sopron KC",
+  "city" : "Sopron",
+  "foundedYear" : 1983,
+  "players" : [ ],
+  "averageHeight" : 0.0
+}, {
+  "id" : "b2470f07-94a2-4df1-860b-c4e81a03e766",
+  "name" : "DEAC",
+  "city" : "Debrecen",
+  "foundedYear" : 1980,
+  "players" : [ ],
+  "averageHeight" : 0.0
+}, {
+  "id" : "969ba104-da0e-4696-852a-a42d0bc39973",
+  "name" : "NKA Pécs",
+  "city" : "Pécs",
+  "foundedYear" : 1981,
+  "players" : [ ],
+  "averageHeight" : 0.0
+} ]
